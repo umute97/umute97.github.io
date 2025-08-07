@@ -1,0 +1,1 @@
+import{o as t,c as o,a as r}from"./index-ed9dde75.js";const s={xmlns:"http://www.w3.org/2000/svg",width:"3rem",height:"3rem",viewBox:"-1 -1 9 9"};function n(a,e){return t(),o("svg",s,e[0]||(e[0]=[r("path",{d:"m0 0 7 7M0 7l7-7"},null,-1)]))}const c={render:n};export{c as default,n as render};
